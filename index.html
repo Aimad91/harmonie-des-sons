@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Festival "Harmonie des Sons" — Page officielle</title>
+    <meta
+      name="description"
+      content="Page promotionnelle du festival de musique Harmonie des Sons : programme, vidéo, extrait audio, localisation et contact."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- =========================
+       EN-TÊTE + NAVIGATION
+       ========================= -->
+    <header id="haut" role="banner">
+      <!-- Logo + titre -->
+      <div class="brand">
+        <img
+          src="images/logo.png"
+          alt="Logo du festival Harmonie des Sons"
+          class="logo"
+        />
+        <div>
+          <h1>Festival « Harmonie des Sons »</h1>
+          <p class="tagline">3 jours de musique, d’émotions et de partage</p>
+        </div>
+      </div>
+
+      <!-- Navigation principale -->
+      <nav aria-label="Navigation principale">
+        <ul class="nav">
+          <li><a href="#video">Vidéo</a></li>
+          <li><a href="#audio">Audio</a></li>
+          <li><a href="#infos">Infos</a></li>
+          <li><a href="#carte">Carte</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- =========================
+       CONTENU PRINCIPAL
+       ========================= -->
+    <main id="contenu" role="main">
+      <!-- Section présentant le festival  -->
+      <section id="intro" class="ribbon" aria-labelledby="titre-intro">
+        <h2 id="titre-intro">À propos du festival</h2>
+        <article>
+          <p>
+            Bienvenue au festival <strong>Harmonie des Sons</strong> ! Retrouvez
+            des artistes de tous horizons, des scènes ouvertes et des
+            masterclasses tout au long du week-end.
+          </p>
+          <blockquote class="citation">
+            La musique commence là où s’arrête le pouvoir des mots.
+          </blockquote>
+        </article>
+      </section>
+
+      <!-- =========================
+         VIDÉO 
+         ========================= -->
+      <section id="video" aria-labelledby="titre-video">
+        <h2 id="titre-video">Vidéo promotionnelle</h2>
+
+        <!-- Texte alternatif d’accessibilité  -->
+        <p class="sr-only">
+          Vidéo de présentation du festival : extraits de concerts, coulisses et
+          ambiance générale.
+        </p>
+
+        <video class="media" controls poster="images/apercu-video.jpg">
+          <source src="videos/promo.mp4" type="video/mp4" />
+          Votre navigateur ne supporte pas la balise vidéo.
+        </video>
+        <p class="legende">
+          Découvrez l’ambiance unique d’« Harmonie des Sons » en 60 secondes.
+        </p>
+      </section>
+
+      <!-- =========================
+         AUDIO 
+         ========================= -->
+      <section id="audio" aria-labelledby="titre-audio">
+        <h2 id="titre-audio">Extrait audio d’un artiste invité</h2>
+
+        <!-- Texte alternatif d’accessibilité  -->
+        <p class="sr-only">
+          Extrait audio : 30 secondes d’un morceau live d’un artiste du
+          festival.
+        </p>
+
+        <audio class="media" controls>
+          <source src="audios/extrait.mp3" type="audio/mpeg" />
+          Votre navigateur ne supporte pas la balise audio.
+        </audio>
+        <p class="legende">Un aperçu sonore avant la grande scène.</p>
+      </section>
+
+      <!-- =========================
+         INFORMATIONS 
+         ========================= -->
+      <section id="infos" aria-labelledby="titre-infos">
+        <h2 id="titre-infos">Programme & Billetterie</h2>
+
+        <!-- Deux colonnes en inline-block -->
+        <article class="col">
+          <h3>Programme</h3>
+          <ul class="liste-prog">
+            <li><strong>Jour 1 :</strong> Ouverture & Scène Indie</li>
+            <li><strong>Jour 2 :</strong> World, Jazz & Masterclasses</li>
+            <li><strong>Jour 3 :</strong> Pop Électro & Grand Final</li>
+          </ul>
+        </article>
+
+        <article class="col">
+          <h3>Billetterie</h3>
+          <p>
+            Pass <em>Jour</em> ou <em>3 Jours</em>, tarifs réduits pour
+            étudiants et –12 ans. Points de vente partenaires et billetterie sur
+            place.
+          </p>
+          <aside class="note" aria-label="Information pratique">
+            <strong>Astuce :</strong> réservez tôt pour bénéficier des meilleurs
+            tarifs.
+          </aside>
+        </article>
+
+        <!-- Effacer le flux en mode classique  -->
+        <div class="clearfix" aria-hidden="true"></div>
+      </section>
+
+      <!-- =========================
+         CARTE 
+         ========================= -->
+      <section id="carte" aria-labelledby="titre-carte">
+        <h2 id="titre-carte">Où nous trouver</h2>
+        <!-- Exemple d’embed Google Maps en iframe -->
+        <iframe
+          class="map"
+          title="Localisation du festival"
+          src="https://www.google.com/maps?q=Place%20Jemaa%20el-Fna%2C%20Marrakech&output=embed"
+          width="600"
+          height="450"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+        >
+        </iframe>
+        <p class="legende">
+          Adresse exacte et accès détaillés disponibles dans votre e-mail de
+          confirmation.
+        </p>
+      </section>
+
+      <!-- =========================
+         FORMULAIRE 
+         ========================= -->
+      <section id="contact" aria-labelledby="titre-contact">
+        <h2 id="titre-contact">Contact & Newsletter</h2>
+
+        <!-- Formulaire stylisé, accessible et commenté -->
+        <form action="#" method="post" class="form">
+          <!-- Nom -->
+          <div class="champ">
+            <label for="nom">Nom</label>
+            <input
+              type="text"
+              id="nom"
+              name="nom"
+              placeholder="Votre nom"
+              required
+            />
+          </div>
+
+          <!-- Email -->
+          <div class="champ">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="votre@mail.com"
+              required
+            />
+          </div>
+
+          <!-- Sujet (liste déroulante) -->
+          <div class="champ">
+            <label for="sujet">Sujet</label>
+            <select id="sujet" name="sujet" required>
+              <option value="" selected disabled>
+                — Choisissez un sujet —
+              </option>
+              <option value="infos">Informations générales</option>
+              <option value="billets">Billetterie</option>
+              <option value="acces">Accès & plan</option>
+              <option value="presse">Presse</option>
+            </select>
+          </div>
+
+          <!-- Message -->
+          <div class="champ">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Votre message..."
+            ></textarea>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="champ">
+            <input type="checkbox" id="newsletter" name="newsletter" />
+            <label for="newsletter">Je souhaite recevoir la newsletter</label>
+          </div>
+
+          <!-- Bouton d’envoi -->
+          <div class="actions">
+            <button type="submit" class="btn">Envoyer</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <!-- =========================
+       PIED DE PAGE
+       ========================= -->
+    <footer role="contentinfo">
+      <p>
+        © <span id="annee">2025</span> Harmonie des Sons — Tous droits réservés.
+        <a href="#haut" class="retour-haut">Retour en haut ↑</a>
+      </p>
+    </footer>
+  </body>
+</html>
